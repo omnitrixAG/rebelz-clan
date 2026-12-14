@@ -1,7 +1,9 @@
-import json, base64, html
+import json, base64, html, os
 
-products = json.load(open("confirmed_products.json"))
-logo_b64 = open("/mnt/user-data/uploads/OMNITRIX/REBELZ_CLAUDE_CODE/02_catalogue/logo.b64").read().strip()
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+products = json.load(open(os.path.join(HERE, "confirmed_products.json")))
+logo_b64 = open(os.path.join(HERE, "logo.b64")).read().strip()
 
 CATALOGUE_URL = "https://claude.ai/artifact/KPSwk1JNL4VxNuMzCeSeUP"
 TALLY_URL = "https://tally.so/embed/aOBZqv?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
@@ -325,6 +327,6 @@ footer{{padding:56px 20px 28px}}
 </body>
 </html>'''
 
-open("/home/claude/rebelz-site/index.html", "w", encoding="utf-8").write(html_out)
+open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(html_out)
 print("bytes:", len(html_out))
 print("em dash count:", html_out.count("—"))
