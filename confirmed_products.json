@@ -1,0 +1,293 @@
+[
+  {
+    "name": "Medusa Jacket",
+    "handle": "medusa-jacket",
+    "cat": "Jackets",
+    "price": 4599,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/IMG_0588.jpg?v=1788335986",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/IMG_0587.jpg?v=1788335986"
+    ]
+  },
+  {
+    "name": "Heritage Leather Jacket",
+    "handle": "heritage-leather-jacket-1",
+    "cat": "Jackets",
+    "price": 7500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/IMG_0906.jpg?v=1789420928"
+    ]
+  },
+  {
+    "name": "Heritage Leather Pants",
+    "handle": "heritage-leather-pants-1",
+    "cat": "Pants and shorts",
+    "price": 4499,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/IMG_0908.jpg?v=1789420714"
+    ]
+  },
+  {
+    "name": "Cargo shorts",
+    "handle": "cargo-shorts",
+    "cat": "Pants and shorts",
+    "price": 1500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [
+      "Red",
+      "Black",
+      "Gold",
+      "Rose gold",
+      "Purple"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_052453.png?v=1788330493"
+    ]
+  },
+  {
+    "name": "Sporty Tracksuit Top",
+    "handle": "sporty-track-suit",
+    "cat": "Tracksuits",
+    "price": 2700,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [
+      "S"
+    ],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_042649.png?v=1788330498",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050410.png?v=1788330498",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_042337_7358ceaf-70d1-438b-aa7e-1cd39c4ddb05.png?v=1788330496"
+    ]
+  },
+  {
+    "name": "Sporty Tracksuit Bottoms",
+    "handle": "sporty-tracksuit-bottoms",
+    "cat": "Tracksuits",
+    "price": 2500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [
+      "S"
+    ],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_044138.png?v=1788330495",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_044202.png?v=1788330495",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_042337.png?v=1788330496"
+    ]
+  },
+  {
+    "name": "The Rebel",
+    "handle": "the-rebel",
+    "cat": "Tops and hoodies",
+    "price": 2600,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/DDC861C0-80D2-4C38-B2DA-EB27BE53F97B.png?v=1788789471",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/5A5DCA30-0CC0-4171-8FD1-3C0CCC2C5A80.png?v=1788789507",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_041204.png?v=1788330603"
+    ]
+  },
+  {
+    "name": "The Rebel (black)",
+    "handle": "the-rebel-black",
+    "cat": "Tops and hoodies",
+    "price": 2600,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/A506BC6B-2AD0-4EFC-AF95-87E889FB9719.png?v=1788789471",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_034807.jpg?v=1788330603",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_035122.jpg?v=1788330603"
+    ]
+  },
+  {
+    "name": "Purple Rebel",
+    "handle": "purple-rebel",
+    "cat": "Tops and hoodies",
+    "price": 2500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_042618.png?v=1788330499",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_042205.png?v=1788330498"
+    ]
+  },
+  {
+    "name": "Green Rebel",
+    "handle": "green-rebel",
+    "cat": "Tops and hoodies",
+    "price": 2500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050859_a7e46a50-9a0e-472e-8290-95f7561eb6ea.png?v=1788332993",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_051054_00854ae4-cdda-4d06-a3e8-b8b8d38e2d40.png?v=1788332993"
+    ]
+  },
+  {
+    "name": "Grey Rebel",
+    "handle": "grey-rebel",
+    "cat": "Tops and hoodies",
+    "price": 2500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_051156_d4d97c70-2008-4695-acd1-1f2d7f6624f8.png?v=1788332993",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_051120_12c9e151-a3dd-4fff-8ffb-d40ff5beee45.png?v=1788332992"
+    ]
+  },
+  {
+    "name": "Black Rebelz",
+    "handle": "womens-casual-wear-example-product-4",
+    "cat": "Tops and hoodies",
+    "price": 2500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050525_68c89d0b-a261-44fe-8e43-f986118aa542.png?v=1788332993",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050545_c89926fe-9918-4a96-94c3-434b57b4b57b.png?v=1788332992",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_051004_0110f7f6-b1fc-4b6e-8c26-345c5e5a01da.png?v=1788332992"
+    ]
+  },
+  {
+    "name": "White Rebelz",
+    "handle": "womens-casual-wear-example-product-2",
+    "cat": "Tops and hoodies",
+    "price": 2500,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050619_18fc5cf4-6fef-49e9-a4f2-fab82ead1b4a.png?v=1788332992",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050931_1a68e7c6-8162-417b-ad03-9fdad328eaa1.png?v=1788332993"
+    ]
+  },
+  {
+    "name": "Ladies hoodie",
+    "handle": "womens-casual-wear-example-product-3",
+    "cat": "Tops and hoodies",
+    "price": 1200,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_045046.png?v=1788330498",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_034411.png?v=1788330603",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/7ecfcc39-877f-472e-a15f-86447cfd0ada.jpg?v=1788330602"
+    ]
+  },
+  {
+    "name": "TANK TOP",
+    "handle": "womens-casual-wear-example-product-1",
+    "cat": "Tops and hoodies",
+    "price": 2000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldout": [],
+    "colours": [
+      "Red",
+      "Black",
+      "Blue",
+      "Clear",
+      "Gray",
+      "Yellow"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_045921_dd916ecc-cc32-4ced-a731-37f348d930d6.png?v=1788331445",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050004_3cc804d5-395e-417e-9928-d8f792740d17.png?v=1788332197",
+      "https://cdn.shopify.com/s/files/1/0602/4691/7178/files/Photoroom_20260902_050226_54b19986-7e48-46d2-ade8-9d6c57266fd8.png?v=1788331445"
+    ]
+  }
+]
