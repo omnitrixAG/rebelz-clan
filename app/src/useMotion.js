@@ -31,6 +31,30 @@ export default function useMotion() {
       });
     }
 
+    // cinematic hero: pin and scrub as the page scrolls past it, one orchestrated
+    // entrance into the rest of the site rather than a static photo
+    const hero = document.querySelector(".hero");
+    const heroBg = document.querySelector(".hero-bg");
+    const heroScrim = document.querySelector(".hero-scrim");
+    const heroContent = document.querySelector(".hero-content");
+    let heroTrigger;
+    if (hero && !prefersReduced && window.innerWidth > 760) {
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: hero,
+          start: "top top",
+          end: "+=70%",
+          scrub: 0.6,
+          pin: true,
+          pinSpacing: true,
+        },
+      });
+      tl.to(heroBg, { scale: 1.22, ease: "none" }, 0)
+        .to(heroContent, { y: -60, opacity: 0, ease: "none" }, 0)
+        .fromTo(heroScrim, { opacity: 0.4 }, { opacity: 1, ease: "none" }, 0);
+      heroTrigger = tl.scrollTrigger;
+    }
+
     // scroll reveals: one trigger per element, fade + translate up, once
     const els = gsap.utils.toArray(".reveal");
     els.forEach((el) => {

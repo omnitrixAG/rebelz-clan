@@ -11,7 +11,10 @@ export default function ProductGrid() {
         {products.map((p) => (
           <div className="card" key={p.handle}>
             <div className="card-media">
-              <img src={p.images?.[0]} alt={p.name} loading="lazy" />
+              <img className="media-front" src={p.images?.[0]} alt={p.name} loading="lazy" />
+              {p.images?.[1] && (
+                <img className="media-back" src={p.images[1]} alt={`${p.name}, detail`} loading="lazy" />
+              )}
               {p.soldout?.length > 0 && (
                 <span className="soldout-tag">{p.soldout.join(", ")} sold out</span>
               )}
