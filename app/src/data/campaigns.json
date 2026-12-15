@@ -1,0 +1,37 @@
+{
+  "cycleStart": "2026-12-15T00:00:00Z",
+  "cycleHours": 48,
+  "override": null,
+  "campaigns": [
+    {
+      "id": "night-walk",
+      "eyebrow": "Campaign 01",
+      "headline": "Night Walk",
+      "handles": ["medusa-jacket", "heritage-leather-jacket-1", "heritage-leather-pants-1"]
+    },
+    {
+      "id": "clan-uniform",
+      "eyebrow": "Campaign 02",
+      "headline": "Clan Uniform",
+      "handles": ["sporty-track-suit", "sporty-tracksuit-bottoms", "cargo-shorts"]
+    },
+    {
+      "id": "the-rebel-line",
+      "eyebrow": "Campaign 03",
+      "headline": "The Rebel Line",
+      "handles": ["the-rebel", "the-rebel-black", "purple-rebel"]
+    },
+    {
+      "id": "colour-theory",
+      "eyebrow": "Campaign 04",
+      "headline": "Colour Theory",
+      "handles": ["green-rebel", "grey-rebel", "womens-casual-wear-example-product-4"]
+    },
+    {
+      "id": "everyday-clan",
+      "eyebrow": "Campaign 05",
+      "headline": "Everyday Clan",
+      "handles": ["womens-casual-wear-example-product-2", "womens-casual-wear-example-product-3", "womens-casual-wear-example-product-1"]
+    }
+  ]
+}

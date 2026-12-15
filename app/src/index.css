@@ -71,6 +71,13 @@ section{padding:var(--s-7) 0}
 .card:hover .card-media .media-front{opacity:0}
 @media (hover:none){.card-media .media-back{display:none}}
 .soldout-tag{position:absolute;top:10px;left:10px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);border:1px solid var(--line);padding:4px 8px}
+.featured-tag{position:absolute;top:10px;right:10px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:4px 8px}
+
+/* Footer brand mark: cropped straight from a product photo, not final
+   artwork. Kept visibly rough (desaturated, soft edge) on purpose so it
+   reads as a placeholder, not a finished logo. */
+.foot-brand{display:flex;align-items:center;gap:10px}
+.foot-patch{width:28px;height:28px;border-radius:50%;filter:grayscale(1) contrast(1.1);opacity:.55;object-fit:cover}
 .card-body{padding-top:var(--s-2)}
 .card-name{font-size:.86rem;margin:0 0 4px}
 .card-meta{display:flex;justify-content:space-between;font-size:.76rem;color:var(--text-dim)}

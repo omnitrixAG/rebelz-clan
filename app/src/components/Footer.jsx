@@ -5,7 +5,10 @@ export default function Footer() {
       <div className="wrap">
         <div className="foot-grid">
           <div className="foot-col">
-            <span className="wordmark">Rebelz Clan</span>
+            <span className="wordmark foot-brand">
+              <img className="foot-patch" src="/patch-placeholder.png" alt="Rebelz Clan patch (placeholder, pending final artwork)" />
+              Rebelz Clan
+            </span>
           </div>
           <div className="foot-col">
             <h3>Navigate</h3>
