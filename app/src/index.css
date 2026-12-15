@@ -17,16 +17,16 @@ a,button{-webkit-tap-highlight-color:transparent}
 .reveal{opacity:0;transform:translateY(24px)}
 
 /* Header */
-header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,9,8,0);border-bottom:1px solid transparent;transition:background .3s ease,border-color .3s ease}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:linear-gradient(180deg,rgba(10,9,8,.62) 0%,rgba(10,9,8,.28) 70%,rgba(10,9,8,0) 100%);border-bottom:1px solid transparent;transition:background .3s ease,border-color .3s ease}
 header.scrolled{background:rgba(10,9,8,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{position:relative;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:22px var(--s-3)}
 .brand{display:flex;align-items:center;gap:10px}
 .brand img{width:28px;height:28px;border-radius:2px;object-fit:cover}
 .wordmark{font-weight:700;letter-spacing:.14em;font-size:.95rem;text-transform:uppercase}
-.navlinks{display:flex;gap:var(--s-5);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim)}
-.navlinks a{position:relative;padding-bottom:4px;transition:color .2s ease}
+.navlinks{display:flex;gap:var(--s-5);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text)}
+.navlinks a{position:relative;padding-bottom:4px;transition:color .2s ease;text-shadow:0 1px 3px rgba(0,0,0,.5)}
 .navlinks a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold-bright);transition:width .25s ease}
-.navlinks a:hover{color:var(--text)}
+.navlinks a:hover{color:var(--gold-bright)}
 .navlinks a:hover::after{width:100%}
 @media (max-width:760px){.navlinks{display:none}}
 
