@@ -8,13 +8,13 @@ export default function Footer() {
             <span className="wordmark">Rebelz Clan</span>
           </div>
           <div className="foot-col">
-            <h4>Navigate</h4>
+            <h3>Navigate</h3>
             <a href="#drop">The Drop</a>
             <a href="#lookbook">Lookbook</a>
             <a href="#waitlist">Join the Clan</a>
           </div>
           <div className="foot-col">
-            <h4>Contact</h4>
+            <h3>Contact</h3>
             <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
             <a href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp</a>
           </div>
