@@ -6,11 +6,12 @@ import Lookbook from "./components/Lookbook";
 import Waitlist from "./components/Waitlist";
 import Footer from "./components/Footer";
 import useMotion from "./useMotion";
+import { CurrencyProvider } from "./currency";
 
 export default function App() {
   useMotion();
   return (
-    <>
+    <CurrencyProvider>
       <Header />
       <Hero />
       <Marquee />
@@ -18,6 +19,6 @@ export default function App() {
       <Lookbook />
       <Waitlist />
       <Footer />
-    </>
+    </CurrencyProvider>
   );
 }

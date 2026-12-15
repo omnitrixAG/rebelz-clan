@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
+import { RATES, useCurrency } from "../currency";
 
 export default function Header() {
+  const { code, setCode } = useCurrency();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -35,6 +37,14 @@ export default function Header() {
             <a key={l.href} href={l.href}>{l.label}</a>
           ))}
         </nav>
+        <label className="currency-switch">
+          <span className="sr-only">Display currency</span>
+          <select value={code} onChange={(e) => setCode(e.target.value)} aria-label="Display currency">
+            {Object.entries(RATES).map(([c, r]) => (
+              <option key={c} value={c}>{r.symbol} {c}</option>
+            ))}
+          </select>
+        </label>
         <button
           type="button"
           className="menu-btn"

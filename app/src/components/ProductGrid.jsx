@@ -1,12 +1,17 @@
 import products from "../data/products.json";
+import { formatPrice, useCurrency } from "../currency";
 
 export default function ProductGrid() {
+  const { code } = useCurrency();
   return (
     <section id="drop" className="wrap">
       <div className="section-head">
         <h2>The Drop</h2>
         <span className="count">{products.length} pieces</span>
       </div>
+      {code !== "NGN" && (
+        <p className="price-note">Prices shown in {code} are an approximate guide. Checkout runs in Naira.</p>
+      )}
       <div className="grid">
         {products.map((p) => (
           <div className="card" key={p.handle}>
@@ -23,7 +28,7 @@ export default function ProductGrid() {
               <p className="card-name">{p.name}</p>
               <div className="card-meta">
                 <span>{p.cat}</span>
-                <span>₦{p.price.toLocaleString()}</span>
+                <span>{formatPrice(p.price, code)}</span>
               </div>
             </div>
           </div>
