@@ -1,7 +1,7 @@
 :root{
-  --ink:#0a0908; --ink2:#141210; --paper:#e7e0d1;
-  --gold:#b8914a; --gold-bright:#d9b876;
-  --text:#f2eee3; --text-dim:#978e7a; --line:rgba(242,238,227,.14);
+  --ink:#161812; --ink2:#3A3D2F; --paper:#E9E7DE;
+  --gold:#1F5C31; --gold-bright:#2E7D4A;
+  --text:#E9E7DE; --text-dim:#91927F; --line:rgba(233,231,222,.14);
   --s-1:8px; --s-2:15px; --s-3:20px; --s-4:32px; --s-5:50px; --s-6:80px; --s-7:120px; --s-8:200px;
 }
 *{box-sizing:border-box}

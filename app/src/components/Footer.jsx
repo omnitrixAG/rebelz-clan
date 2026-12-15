@@ -15,8 +15,8 @@ export default function Footer() {
           </div>
           <div className="foot-col">
             <h3>Contact</h3>
-            <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
-            <a href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp</a>
+            <a href="https://instagram.com/rebelzclanszn" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://wa.me/277059023059" target="_blank" rel="noreferrer">WhatsApp</a>
           </div>
         </div>
         <div className="foot-base">
